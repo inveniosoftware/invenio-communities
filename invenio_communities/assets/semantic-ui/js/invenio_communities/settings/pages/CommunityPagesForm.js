@@ -1,5 +1,5 @@
 /*
- * SPDX-FileCopyrightText: 2023 CERN.
+ * SPDX-FileCopyrightText: 2023-2026 CERN.
  * SPDX-License-Identifier: MIT
  */
 
@@ -87,22 +87,14 @@ export class CommunityPagesForm extends Component {
               label={i18next.t("Curation policy")}
               active
             >
-              <RichInputField
-                fieldPath="metadata.curation_policy"
-                className="ck-height-10"
-                fluid
-              />
+              <RichInputField fieldPath="metadata.curation_policy" fluid />
             </AccordionField>
             <AccordionField
               includesPaths={["metadata.page"]}
               label={i18next.t("About page")}
               active
             >
-              <RichInputField
-                fieldPath="metadata.page"
-                className="ck-height-25"
-                fluid
-              />
+              <RichInputField fieldPath="metadata.page" fluid />
             </AccordionField>
             <Button
               primary
