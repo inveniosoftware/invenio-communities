@@ -15,7 +15,7 @@ def is_valid_uuid(value):
     try:
         UUID(str(value))
         return True
-    except (ValueError, AttributeError, TypeError):
+    except ValueError, AttributeError, TypeError:
         return False
 
 

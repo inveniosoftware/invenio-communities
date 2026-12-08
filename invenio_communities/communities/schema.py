@@ -69,7 +69,7 @@ def is_not_uuid(value):
         raise ValidationError(
             _("The ID must not be an Universally Unique IDentifier (UUID).")
         )
-    except (ValueError, TypeError):
+    except ValueError, TypeError:
         pass
 
 
