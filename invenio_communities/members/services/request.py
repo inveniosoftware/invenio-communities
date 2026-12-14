@@ -10,6 +10,7 @@ from invenio_i18n import lazy_gettext as _
 from invenio_notifications.services.uow import NotificationOp
 from invenio_records_resources.services import ConditionalLink, EndpointLink
 from invenio_requests.customizations import RequestType, actions
+from invenio_requests.services.events.config import request_event_anchor
 
 from invenio_communities.notifications.builders import (
     CommunityInvitationAcceptNotificationBuilder,
@@ -196,6 +197,7 @@ class CommunityInvitation(RequestType):
                 "invenio_app_rdm_requests.user_dashboard_request_view",
                 params=["request_pid_value"],
                 vars=update_vars_for_user_dashboard_request_view,
+                anchor=request_event_anchor,
             ),
             else_=EndpointLink(
                 # TODO: Change to
@@ -204,6 +206,7 @@ class CommunityInvitation(RequestType):
                 "invenio_app_rdm_requests.community_dashboard_request_view",
                 params=["pid_value", "request_pid_value"],
                 vars=update_vars_for_community_dashboard_request_view,
+                anchor=request_event_anchor,
             ),
         )
     }
@@ -318,11 +321,13 @@ class MembershipRequestRequestType(RequestType):
                 "invenio_app_rdm_requests.user_dashboard_request_view",
                 params=["request_pid_value"],
                 vars=update_vars_for_user_dashboard_request_view,
+                anchor=request_event_anchor,
             ),
             else_=EndpointLink(
                 "invenio_app_rdm_requests.community_dashboard_membership_request_view",
                 params=["pid_value", "request_pid_value"],
                 vars=update_vars_for_community_dashboard_request_view,
+                anchor=request_event_anchor,
             ),
         )
     }
