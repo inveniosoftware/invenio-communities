@@ -31,12 +31,13 @@ def test_create_communities_custom_fields(app, location, db, search_clear, cli_r
         "mappings"
     ]["properties"]["custom_fields"]
     expected_value = {
+        "dynamic": "true",
         "properties": {
             "mycommunityfield": {
                 "type": "text",
                 "fields": {"keyword": {"type": "keyword"}},
             }
-        }
+        },
     }
     assert community_mapping_field == expected_value
 
