@@ -1,22 +1,22 @@
 # Translations template for invenio-communities.
-# Copyright (C) 2025 CERN
+# Copyright (C) 2026 CERN
 # This file is distributed under the same license as the invenio-communities
 # project.
-# FIRST AUTHOR <EMAIL@ADDRESS>, 2025.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: invenio-communities 19.1.0\n"
+"Project-Id-Version: invenio-communities VERSION\n"
 "Report-Msgid-Bugs-To: info@inveniosoftware.org\n"
-"POT-Creation-Date: 2026-11-12 16:09+0100\n"
+"POT-Creation-Date: 2026-12-17 22:28+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: invenio_communities/config.py:69 invenio_communities/config.py:171
 #: invenio_communities/config.py:213
@@ -140,9 +140,9 @@ msgid ""
 " community."
 msgstr ""
 
-#: invenio_communities/administration/communities.py:27
 #: invenio_communities/administration/communities.py:28
 #: invenio_communities/administration/communities.py:29
+#: invenio_communities/administration/communities.py:30
 #: invenio_communities/ext.py:145
 #: invenio_communities/templates/semantic-ui/invenio_communities/frontpage.html:9
 #: invenio_communities/templates/semantic-ui/invenio_communities/frontpage.html:21
@@ -186,46 +186,46 @@ msgstr ""
 msgid "One role must be defined as owner."
 msgstr ""
 
-#: invenio_communities/administration/communities.py:40
-#: invenio_communities/administration/communities.py:116
+#: invenio_communities/administration/communities.py:41
+#: invenio_communities/administration/communities.py:118
 msgid "Slug"
 msgstr ""
 
-#: invenio_communities/administration/communities.py:41
-#: invenio_communities/administration/communities.py:119
+#: invenio_communities/administration/communities.py:42
+#: invenio_communities/administration/communities.py:121
 msgid "Title"
 msgstr ""
 
-#: invenio_communities/administration/communities.py:43
-#: invenio_communities/administration/communities.py:121
+#: invenio_communities/administration/communities.py:44
+#: invenio_communities/administration/communities.py:123
 #: invenio_communities/communities/services/facets.py:12
 msgid "Type"
 msgstr ""
 
-#: invenio_communities/administration/communities.py:44
+#: invenio_communities/administration/communities.py:45
 #: invenio_communities/communities/services/config.py:51
 msgid "Featured"
 msgstr ""
 
-#: invenio_communities/administration/communities.py:45
-#: invenio_communities/administration/communities.py:122
+#: invenio_communities/administration/communities.py:46
+#: invenio_communities/administration/communities.py:124
 msgid "Created"
 msgstr ""
 
-#: invenio_communities/administration/communities.py:50
-#: invenio_communities/administration/communities.py:108
+#: invenio_communities/administration/communities.py:51
+#: invenio_communities/administration/communities.py:110
 msgid "Feature"
 msgstr ""
 
-#: invenio_communities/administration/communities.py:56
+#: invenio_communities/administration/communities.py:57
 msgid "Delete"
 msgstr ""
 
-#: invenio_communities/administration/communities.py:62
+#: invenio_communities/administration/communities.py:63
 msgid "Restore"
 msgstr ""
 
-#: invenio_communities/administration/communities.py:96
+#: invenio_communities/administration/communities.py:98
 msgid "Community"
 msgstr ""
 
@@ -695,21 +695,27 @@ msgstr ""
 msgid "💬 New comment on '{request_title}'"
 msgstr ""
 
-#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:31
-#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:30
+#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:32
+#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:31
 #, python-brace-format
-msgid "'@{user_name}' commented on '{request_title}':"
+msgid "'{user_name}' commented on '{request_title}':"
 msgstr ""
 
-#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:37
-#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:63
-#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:36
-#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:62
+#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:34
+#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:33
+#, python-brace-format
+msgid "A new comment was posted on '{request_title}':"
+msgstr ""
+
+#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:41
+#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:67
+#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:40
+#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:66
 msgid "Check out the request"
 msgstr ""
 
-#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:43
-#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:42
+#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:47
+#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:46
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.accept.jinja:43
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.cancel.jinja:42
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.decline.jinja:42
@@ -736,8 +742,8 @@ msgstr ""
 msgid "This is an auto-generated message. To manage notifications, visit your"
 msgstr ""
 
-#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:43
-#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:42
+#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:47
+#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:46
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.accept.jinja:43
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.cancel.jinja:42
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.decline.jinja:42
@@ -764,35 +770,35 @@ msgstr ""
 msgid "account settings"
 msgstr ""
 
-#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:49
-#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:48
-#, python-brace-format
-msgid "@{user_name} commented on '{request_title}'"
-msgstr ""
-
 #: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:53
 #: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:52
+#, python-brace-format
+msgid "{user_name} commented on '{request_title}'"
+msgstr ""
+
+#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:57
+#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:56
 #, python-brace-format
 msgid "Check out the request: {request_link}"
 msgstr ""
 
-#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:59
-#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:58
+#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-invitation-request.create.jinja:63
+#: invenio_communities/templates/semantic-ui/invenio_notifications/comment-subcommunity-request.create.jinja:62
 #, python-brace-format
-msgid "*@{user_name}* commented on *{request_title}*"
+msgid "*{user_name}* commented on *{request_title}*"
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.accept.jinja:19
 #, python-brace-format
 msgid ""
-"✅ @{user_name} accepted the invitation to join community "
+"✅ {user_name} accepted the invitation to join community "
 "'{community_title}'."
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.accept.jinja:25
 #, python-brace-format
 msgid ""
-"'@{user_name}' accepted the invitation to join your community "
+"'{user_name}' accepted the invitation to join your community "
 "'{community_title}'"
 msgstr ""
 
@@ -823,7 +829,7 @@ msgstr ""
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.accept.jinja:49
 #, python-brace-format
 msgid ""
-"@{user_name} accepted the invitation to join your community "
+"{user_name} accepted the invitation to join your community "
 "'{community_title}'"
 msgstr ""
 
@@ -851,87 +857,87 @@ msgstr ""
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.accept.jinja:61
 #, python-brace-format
 msgid ""
-"*@{user_name}* accepted the invitation to join your community "
+"*{user_name}* accepted the invitation to join your community "
 "*{community_title}*"
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.cancel.jinja:18
 #, python-brace-format
-msgid "❌ Community member invitation cancelled for @{user_name}"
+msgid "❌ Community member invitation cancelled for {user_name}"
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.cancel.jinja:24
 #, python-brace-format
 msgid ""
-"The invitation for '@{user_name}' to join community '{community_title}' "
+"The invitation for '{user_name}' to join community '{community_title}' "
 "was cancelled"
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.cancel.jinja:48
 #, python-brace-format
 msgid ""
-"The invitation for @{user_name} to join your community "
-"'{community_title}' was cancelled"
+"The invitation for {user_name} to join your community '{community_title}'"
+" was cancelled"
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.cancel.jinja:60
 #, python-brace-format
 msgid ""
-"The invitation for *@{user_name}* to join your community "
+"The invitation for *{user_name}* to join your community "
 "*'{community_title}'* was cancelled"
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.decline.jinja:18
 #, python-brace-format
-msgid "⛔️ @{user_name} declined the invitation to join '{community_title}'"
+msgid "⛔️ {user_name} declined the invitation to join '{community_title}'"
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.decline.jinja:24
 #, python-brace-format
 msgid ""
-"'@{user_name}' declined the invitation to join your community "
+"'{user_name}' declined the invitation to join your community "
 "'{community_title}'"
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.decline.jinja:48
 #, python-brace-format
 msgid ""
-"@{user_name} declined the invitation to join your community "
+"{user_name} declined the invitation to join your community "
 "{community_title}"
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.decline.jinja:60
 #, python-brace-format
 msgid ""
-"*@{user_name}* declined the invitation to join your community "
+"*{user_name}* declined the invitation to join your community "
 "*{community_title}*"
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.expire.jinja:22
 #, python-brace-format
 msgid ""
-"⌛️ The invitation for '@{user_name}' to join community "
-"'{community_title}' expired"
+"⌛️ The invitation for '{user_name}' to join community '{community_title}'"
+" expired"
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.expire.jinja:28
 #, python-brace-format
 msgid ""
-"The invitation for '@{user_name}' to join community '{community_title}' "
+"The invitation for '{user_name}' to join community '{community_title}' "
 "expired"
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.expire.jinja:43
 #, python-brace-format
 msgid ""
-"The invitation for '@{user_name}' to join community '{community_title}' "
+"The invitation for '{user_name}' to join community '{community_title}' "
 "expired."
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-invitation.expire.jinja:50
 #, python-brace-format
 msgid ""
-"The invitation for *@{user_name}* to join community *{community_title}* "
+"The invitation for *{user_name}* to join community *{community_title}* "
 "expired."
 msgstr ""
 
@@ -1013,7 +1019,7 @@ msgstr ""
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-membership-request.cancel.jinja:18
 #, python-brace-format
 msgid ""
-"The request from '@{requester_name}' to join the community "
+"The request from '{requester_name}' to join the community "
 "'{community_title}' was cancelled"
 msgstr ""
 
@@ -1021,14 +1027,14 @@ msgstr ""
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-membership-request.cancel.jinja:41
 #, python-brace-format
 msgid ""
-"The membership request from '@{requester_name}' to join the community "
+"The membership request from '{requester_name}' to join the community "
 "'{community_title}' was cancelled"
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-membership-request.cancel.jinja:51
 #, python-brace-format
 msgid ""
-"The membership request from *@{requester_name}* to join the community "
+"The membership request from *{requester_name}* to join the community "
 "*{community_title}* was cancelled"
 msgstr ""
 
@@ -1065,8 +1071,8 @@ msgstr ""
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-membership-request.expire.jinja:56
 #, python-brace-format
 msgid ""
-"The request from '@{user_name}' to join the community '{community_title}'"
-" expired"
+"The request from '{user_name}' to join the community '{community_title}' "
+"expired"
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-membership-request.expire.jinja:68
@@ -1077,24 +1083,24 @@ msgstr ""
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-membership-request.expire.jinja:70
 #, python-brace-format
 msgid ""
-"The request from *@{user_name}* to join the community *{community_title}*"
-" expired"
+"The request from *{user_name}* to join the community *{community_title}* "
+"expired"
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-membership-request.submit.jinja:19
 #, python-brace-format
-msgid "New request from '@{user_name}' to join the community '{community_title}'"
+msgid "New request from '{user_name}' to join the community '{community_title}'"
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-membership-request.submit.jinja:26
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-membership-request.submit.jinja:49
 #, python-brace-format
-msgid "'@{user_name}' wants to join the community '{community_title}' as '{role}'"
+msgid "'{user_name}' wants to join the community '{community_title}' as '{role}'"
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/community-membership-request.submit.jinja:60
 #, python-brace-format
-msgid "*@{user_name}* wants to join the community *{community_title}* as *{role}*"
+msgid "*{user_name}* wants to join the community *{community_title}* as *{role}*"
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.accept.jinja:26
@@ -1108,8 +1114,8 @@ msgstr ""
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.accept.jinja:48
 #, python-brace-format
 msgid ""
-"@{username} accepted the invitation for \"{community_title}\" to join as "
-"a subcommunity of \"{parent_community_title}\"."
+"{username} accepted the invitation for \"{community_title}\" to join as a"
+" subcommunity of \"{parent_community_title}\"."
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.accept.jinja:36
@@ -1150,8 +1156,8 @@ msgstr ""
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.accept.jinja:58
 #, python-brace-format
 msgid ""
-"@{username} accepted the invitation the request for \"{community_title}\""
-" to join as a subcommunity of \"{parent_community_title}\"."
+"{username} accepted the invitation the request for \"{community_title}\" "
+"to join as a subcommunity of \"{parent_community_title}\"."
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.create.jinja:25
@@ -1194,8 +1200,8 @@ msgstr ""
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.decline.jinja:58
 #, python-brace-format
 msgid ""
-"@{username} declined the invitation for \"{community_title}\" to join as "
-"a subcommunity of \"{parent_community_title}\"."
+"{username} declined the invitation for \"{community_title}\" to join as a"
+" subcommunity of \"{parent_community_title}\"."
 msgstr ""
 
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-invitation-request.expire.jinja:23
@@ -1238,7 +1244,7 @@ msgstr ""
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-request.accept.jinja:58
 #, python-brace-format
 msgid ""
-"The community manager @{username} accepted the request for "
+"The community manager {username} accepted the request for "
 "\"{community_title}\" to join as a subcommunity of "
 "\"{parent_community_title}\"."
 msgstr ""
@@ -1270,7 +1276,7 @@ msgstr ""
 #: invenio_communities/templates/semantic-ui/invenio_notifications/subcommunity-request.decline.jinja:58
 #, python-brace-format
 msgid ""
-"The community manager @{username} declined the request for "
+"The community manager {username} declined the request for "
 "\"{community_title}\" to join as a subcommunity of "
 "\"{parent_community_title}\"."
 msgstr ""
