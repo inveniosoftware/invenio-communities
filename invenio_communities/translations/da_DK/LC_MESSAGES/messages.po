@@ -4,6 +4,7 @@
 # project.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
+
 msgid ""
 msgstr ""
 "Project-Id-Version: invenio-communities 28.1.0\n"
