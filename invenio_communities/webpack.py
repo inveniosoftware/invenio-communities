@@ -53,7 +53,6 @@ communities = WebpackThemeBundle(
                 "i18next-browser-languagedetector": "^8.3.0",
                 "lodash": "^4.17.0",
                 "luxon": "^1.23.0",
-                "path": "^0.12.0",
                 "prop-types": "^15.7.0",
                 "qs": "^6.9.0",
                 "react": "^18.3.1",
