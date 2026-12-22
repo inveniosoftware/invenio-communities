@@ -42,6 +42,8 @@ communities = WebpackThemeBundle(
                 "invenio-communities-admin-featured": "./js/invenio_communities/administration/details.js",
                 "invenio-communities-subcommunities": "./js/invenio_communities/subcommunity/search.js",
                 "invenio-communities-subcommunities-new": "./js/invenio_communities/subcommunity/new.js",
+                "invenio-communities-blocked-users": "./js/invenio_communities/blockedUsers/settings.js",
+                "invenio-communities-block-user-button": "./js/invenio_communities/blockedUsers/requestButton.js",
             },
             dependencies={
                 "@semantic-ui-react/css-patch": "^1.0.0",

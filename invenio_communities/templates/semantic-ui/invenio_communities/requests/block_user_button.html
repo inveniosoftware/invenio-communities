@@ -1,0 +1,30 @@
+{#
+  SPDX-FileCopyrightText: 2026 CERN.
+  SPDX-License-Identifier: MIT
+#}
+
+{#
+  Place for the "Block user" button on a request sent to a community.
+  The JS bundle "invenio-communities-block-user-button.js" renders the button,
+  and only for owners of the community.
+#}
+{% macro block_user_button(request) %}
+  {%- set community_id = request.receiver.community %}
+  {%- set creator_id = request.created_by.user %}
+  {%- if config.COMMUNITIES_BLOCKED_USERS_ENABLED and community_id and creator_id %}
+    {%- set community = request.expanded.receiver %}
+    {%- set creator = request.expanded.created_by %}
+    {%- set community_data = {"id": community_id, "title": community.metadata.title} %}
+    {%- set user_data = {
+      "id": creator_id | string,
+      "username": creator.username,
+      "full_name": creator.profile.full_name,
+    } %}
+    <div
+      id="community-block-user"
+      class="flex align-items-start ml-5 mb-10"
+      data-community='{{ community_data | tojson }}'
+      data-user='{{ user_data | tojson }}'
+    ></div>
+  {%- endif %}
+{% endmacro %}

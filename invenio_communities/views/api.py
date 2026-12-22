@@ -30,3 +30,9 @@ def create_subcommunities_api_blueprint(app):
     """Create subcommunities api blueprint."""
     ext = app.extensions["invenio-communities"]
     return ext.subcommunities_resource.as_blueprint()
+
+
+def create_blocked_users_api_blueprint(app):
+    """Create the blueprint of the blocked users API."""
+    ext = app.extensions["invenio-communities"]
+    return ext.blocked_users_resource.as_blueprint()

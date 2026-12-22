@@ -1,0 +1,20 @@
+{#
+  SPDX-FileCopyrightText: 2026 CERN.
+  SPDX-License-Identifier: MIT
+#}
+
+{% extends "invenio_communities/details/settings/base.html" %}
+
+{%- block javascript %}
+{{ super() }}
+{{ webpack['invenio-communities-blocked-users.js'] }}
+{%- endblock javascript %}
+
+{% set active_settings_menu_item = 'blocked_users' %}
+{% set active_community_header_menu_item = 'settings' %}
+
+{%- set community_data = {"id": community_ui["id"], "title": community_ui["metadata"]["title"]} %}
+
+{%- block settings_body %}
+  <div id="blocked-users-app" data-community='{{ community_data | tojson }}'></div>
+{%- endblock settings_body %}

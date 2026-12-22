@@ -136,6 +136,7 @@ HEADER_PERMISSIONS = {
 
 PRIVATE_PERMISSIONS = HEADER_PERMISSIONS | {
     "manage_access",
+    "manage_blocked_users",
     "manage_collections",
     "rename",
     "delete",
@@ -407,6 +408,22 @@ def communities_settings_privileges(pid_value, community, community_ui):
                 member_policy=member_policy,
             ),
         ),
+        permissions=permissions,
+    )
+
+
+@pass_community(serialize=True)
+def communities_settings_blocked_users(pid_value, community, community_ui):
+    """Community settings page that lists the blocked users."""
+    permissions = community.has_permissions_to(PRIVATE_PERMISSIONS)
+    if not permissions["can_manage_blocked_users"]:
+        raise PermissionDeniedError()
+
+    return render_community_theme_template(
+        "invenio_communities/details/settings/blocked_users.html",
+        theme=community_ui.get("theme", {}),
+        community_ui=community_ui,
+        community=community,
         permissions=permissions,
     )
 

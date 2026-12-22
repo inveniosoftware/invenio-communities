@@ -54,6 +54,7 @@ invenio_communities_api = "invenio_communities.views:create_communities_api_blue
 invenio_communities_ext = "invenio_communities.views:blueprint"
 invenio_communities_members_api = "invenio_communities.views:create_members_api_bp_from_app"
 invenio_communities_subcommunities_api = "invenio_communities.views:create_subcommunities_api_blueprint"
+invenio_communities_blocked_users_api = "invenio_communities.views:create_blocked_users_api_blueprint"
 
 [project.entry-points."invenio_base.api_finalize_app"]
 invenio_communities = "invenio_communities.ext:api_finalize_app"
@@ -79,6 +80,7 @@ invenio_communities = "invenio_communities:alembic"
 [project.entry-points."invenio_db.models"]
 invenio_communities = "invenio_communities.communities.records.models"
 invenio_communities_members = "invenio_communities.members.records.models"
+invenio_communities_blocked_users = "invenio_communities.blocked_users.models"
 
 [project.entry-points."invenio_i18n.translations"]
 messages = "invenio_communities"
