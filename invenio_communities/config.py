@@ -33,6 +33,7 @@ COMMUNITIES_ROUTES = {
     "settings": "/communities/<pid_value>/settings",
     "settings_privileges": "/communities/<pid_value>/settings/privileges",
     "settings_submission_policy": "/communities/<pid_value>/settings/submission-policy",
+    "settings_blocked_users": "/communities/<pid_value>/settings/blocked-users",
     "settings_pages": "/communities/<pid_value>/settings/pages",
     "settings_collections": "/communities/<pid_value>/settings/collections",
     "members": "/communities/<pid_value>/members",
@@ -373,6 +374,12 @@ COMMUNITIES_ALWAYS_SHOW_CREATE_LINK = False
 
 COMMUNITIES_ALLOW_MEMBERSHIP_REQUESTS = False
 """Feature flag for membership request."""
+
+COMMUNITIES_BLOCKED_USERS_ENABLED = False
+"""Let community owners block users from sending requests to their community.
+
+A blocked user can't submit records to the community or ask to join it.
+"""
 
 COMMUNITIES_DEFAULT_RECORD_SUBMISSION_POLICY = RecordSubmissionPolicyEnum.OPEN
 """Default value of record submission policy community access setting."""

@@ -30,6 +30,7 @@ from .communities import (
     communities_requests,
     communities_search,
     communities_settings,
+    communities_settings_blocked_users,
     communities_settings_collections,
     communities_settings_pages,
     communities_settings_privileges,
@@ -201,6 +202,10 @@ def create_ui_blueprint(app):
     blueprint.add_url_rule(
         routes["settings_submission_policy"],
         view_func=communities_settings_submission_policy,
+    )
+    blueprint.add_url_rule(
+        routes["settings_blocked_users"],
+        view_func=communities_settings_blocked_users,
     )
     blueprint.add_url_rule(
         routes["settings_pages"],

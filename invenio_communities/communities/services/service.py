@@ -27,6 +27,7 @@ from invenio_search.engine import dsl
 from marshmallow.exceptions import ValidationError
 from sqlalchemy.orm.exc import NoResultFound
 
+from invenio_communities.blocked_users.queries import requests_from_blocked_users_query
 from invenio_communities.communities.records.models import CommunityFeatured
 from invenio_communities.communities.services.links import CommunityLinksTemplate
 from invenio_communities.communities.services.uow import (
@@ -149,10 +150,31 @@ class CommunityService(RecordService):
         params=None,
         search_preference=None,
         expand=False,
+        exclude_blocked_users=False,
         **kwargs,
     ):
-        """Search for requests of a specific community."""
+        """Search for requests of a specific community.
+
+        With ``exclude_blocked_users``, requests sent by users blocked from the
+        community are left out, as on the community's Requests tab.
+        """
         self.require_permission(identity, "search_requests", community_id=community_id)
+
+        filters = [
+            dsl.Q("term", **{"receiver.community": community_id}),
+            ~dsl.Q("term", **{"status": "created"}),
+            # Exclude explicitly MembershipRequestRequestType.type_id .
+            # Requests of that type are returned in a dedicated search on
+            # the MemberService class.
+            # To prevent circular imports and wider refactor for now, we use
+            # the id value directly
+            ~dsl.Q("term", **{"type": "community-membership-request"}),
+        ]
+
+        if exclude_blocked_users:
+            blocked_users_query = requests_from_blocked_users_query(community_id)
+            if blocked_users_query is not None:
+                filters.append(~blocked_users_query)
 
         # Prepare and execute the search
         params = params or {}
@@ -162,19 +184,7 @@ class CommunityService(RecordService):
             params,
             search_preference,
             permission_action=None,
-            extra_filter=dsl.Q(
-                "bool",
-                must=[
-                    dsl.Q("term", **{"receiver.community": community_id}),
-                    ~dsl.Q("term", **{"status": "created"}),
-                    # Exclude explicitly MembershipRequestRequestType.type_id .
-                    # Requests of that type are returned in a dedicated search on
-                    # the MemberService class.
-                    # To prevent circular imports and wider refactor for now, we use
-                    # the id value directly
-                    ~dsl.Q("term", **{"type": "community-membership-request"}),
-                ],
-            ),
+            extra_filter=dsl.Q("bool", must=filters),
             **kwargs,
         ).execute()
 

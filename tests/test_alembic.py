@@ -23,6 +23,7 @@ def test_alembic(base_app, database):
     tables = [x for x in db.metadata.tables]
     assert "communities_metadata" in tables
     assert "communities_members" in tables
+    assert "communities_blocked_users" in tables
 
     # Check that Alembic agrees that there's no further tables to create.
     assert len(ext.alembic.compare_metadata()) == 0

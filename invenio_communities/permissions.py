@@ -20,6 +20,7 @@ from invenio_records_permissions.policies import BasePermissionPolicy
 from invenio_users_resources.services.generators import GroupsEnabled
 from invenio_users_resources.services.permissions import UserManager
 
+from .blocked_users.generators import BlockedFromCommunity
 from .generators import (
     AllowedMemberTypes,
     AuthenticatedUserButNotCommunityMember,
@@ -100,6 +101,7 @@ class CommunityPermissionPolicy(BasePermissionPolicy):
             ],
         ),
         SystemProcess(),
+        BlockedFromCommunity(),
     ]
 
     # who can include a record directly, without a review
@@ -168,8 +170,19 @@ class CommunityPermissionPolicy(BasePermissionPolicy):
             # TODO: Refactor to add NotCommunityCandidate()
             then_=[AuthenticatedUserButNotCommunityMember()],
             else_=[Disable()],
+        ),
+        BlockedFromCommunity(),
+    ]
+
+    # Blocking users from sending requests to the community
+    can_manage_blocked_users = [
+        IfConfig(
+            "COMMUNITIES_BLOCKED_USERS_ENABLED",
+            then_=[CommunityOwners(), SystemProcess()],
+            else_=[Disable()],
         )
     ]
+
     # For search, it might have been useful to let any non-UI cases, but that is too
     # finicky
     can_search_membership_requests = [

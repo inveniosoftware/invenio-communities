@@ -89,6 +89,7 @@ class CommunityResource(RecordResource):
             params=resource_requestctx.args,
             search_preference=search_preference(),
             expand=resource_requestctx.args.get("expand", False),
+            exclude_blocked_users=True,
         )
         return hits.to_dict(), 200
 

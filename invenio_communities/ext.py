@@ -33,6 +33,9 @@ from invenio_communities.subcommunities import (
 )
 
 from . import config
+from .blocked_users.config import BlockedUsersServiceConfig
+from .blocked_users.resource import BlockedUsersResource, BlockedUsersResourceConfig
+from .blocked_users.service import BlockedUsersService
 from .cache.cache import IdentityCache
 from .roles import RoleRegistry
 from .utils import load_community_needs, on_datastore_post_commit
@@ -87,6 +90,9 @@ class InvenioCommunities(object):
         self.subcommunity_service = SubCommunityService(
             SubCommunityServiceConfig.build(app)
         )
+        self.blocked_users_service = BlockedUsersService(
+            BlockedUsersServiceConfig.build(app)
+        )
 
     def init_resource(self, app):
         """Initialize communities resources."""
@@ -103,6 +109,10 @@ class InvenioCommunities(object):
         self.subcommunities_resource = SubCommunityResource(
             config=SubCommunityResourceConfig.build(app),
             service=self.subcommunity_service,
+        )
+        self.blocked_users_resource = BlockedUsersResource(
+            BlockedUsersResourceConfig.build(app),
+            self.blocked_users_service,
         )
 
     def init_hooks(self, app):
